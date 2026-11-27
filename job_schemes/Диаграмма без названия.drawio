@@ -1,0 +1,38 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="KekhBVFgt29kCQ-3lE3i">
+    <mxGraphModel dx="1414" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IKr-byDzchF_k5gsKhd5-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;ФСНБ-22&lt;/b&gt;&lt;div&gt;корень базы&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="120" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ФСНБ - Федеральная сметно-нормативная база" vertex="1">
+          <mxGeometry height="30" width="280" x="50" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-4" edge="1" parent="1" source="IKr-byDzchF_k5gsKhd5-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-5" connectable="0" parent="IKr-byDzchF_k5gsKhd5-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Раздел" vertex="1">
+          <mxGeometry relative="1" x="0.08" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;ГЭСН&lt;/b&gt;&lt;div&gt;Справочник нормативных работ&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="110" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-7" edge="1" parent="1" source="IKr-byDzchF_k5gsKhd5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-8" connectable="0" parent="IKr-byDzchF_k5gsKhd5-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Раздел" vertex="1">
+          <mxGeometry relative="1" x="-0.12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Работа&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Разработка грунта в отвал ...&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="110" y="420" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
