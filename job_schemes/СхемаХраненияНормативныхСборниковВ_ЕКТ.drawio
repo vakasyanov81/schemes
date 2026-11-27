@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="IKr-byDzchF_k5gsKhd5-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;ФСНБ-22&lt;/b&gt;&lt;div&gt;корень базы&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" x="120" y="130" as="geometry" />
+          <mxGeometry height="80" width="120" x="85" y="295" as="geometry" />
         </mxCell>
         <mxCell id="IKr-byDzchF_k5gsKhd5-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ФСНБ - Федеральная сметно-нормативная база" vertex="1">
           <mxGeometry height="30" width="280" x="50" y="40" as="geometry" />
@@ -19,18 +19,56 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKr-byDzchF_k5gsKhd5-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;ГЭСН&lt;/b&gt;&lt;div&gt;Справочник нормативных работ&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="110" y="260" as="geometry" />
+          <mxGeometry height="110" width="140" x="75" y="425" as="geometry" />
         </mxCell>
-        <mxCell id="IKr-byDzchF_k5gsKhd5-7" edge="1" parent="1" source="IKr-byDzchF_k5gsKhd5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-3">
+        <mxCell id="xi3756J7p9cdweiN-OE8-2" edge="1" parent="1" source="IKr-byDzchF_k5gsKhd5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IKr-byDzchF_k5gsKhd5-8" connectable="0" parent="IKr-byDzchF_k5gsKhd5-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Раздел" vertex="1">
-          <mxGeometry relative="1" x="-0.12" as="geometry">
+        <mxCell id="xi3756J7p9cdweiN-OE8-3" connectable="0" parent="xi3756J7p9cdweiN-OE8-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Раздел" vertex="1">
+          <mxGeometry relative="1" x="-0.0364" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IKr-byDzchF_k5gsKhd5-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Работа&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Разработка грунта в отвал ...&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="110" y="420" as="geometry" />
+          <mxGeometry height="110" width="140" x="325" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-5" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Код работы&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;01-01-001-01&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. NomenclatureCodes)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;ТипКода=ФгисЦС&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="140" x="325" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-7" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Состав работы&lt;/b&gt;&lt;div&gt;&lt;div&gt;(т. NomenclatureContent)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Type=ресурсный состав&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="175" x="307.5" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-12" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-13" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="xi3756J7p9cdweiN-OE8-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Элемент состава&lt;/b&gt;&lt;div&gt;&lt;div&gt;(т. NomenclatureContentElement)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="197.5" x="555" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Ресурс&lt;/b&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Песок, вода, бульдозер...&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="583.75" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-16" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="xi3756J7p9cdweiN-OE8-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Код ресурса&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;91.01.01-035&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. NomenclatureCodes)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;ТипКода=Ресурс&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="140" x="583.75" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-18" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="xi3756J7p9cdweiN-OE8-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Расценка&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;цена в разрезе ценовой зоны, квартала и т.д.&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. ResourcePrices)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="175" x="566.25" y="140" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
