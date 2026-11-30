@@ -4,8 +4,17 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-22" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-24" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-25" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="fxR_Ewec4CdvPwis1Ule-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Рецепт / услуга&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Блюдо, полуфабрикат, продукт&lt;/span&gt;&lt;br&gt;&lt;div&gt;Номенклатура&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="200" x="280" y="90" as="geometry" />
+          <mxGeometry height="90" width="200" x="277" y="80" as="geometry" />
         </mxCell>
         <mxCell id="fxR_Ewec4CdvPwis1Ule-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Состав&lt;/b&gt;&lt;div&gt;NomenclatureContent&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="140" x="50" y="40" as="geometry" />
@@ -13,35 +22,41 @@
         <mxCell id="fxR_Ewec4CdvPwis1Ule-11" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-20" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-3" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="fxR_Ewec4CdvPwis1Ule-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Составляющие&lt;/b&gt;&lt;br&gt;&lt;div&gt;NomenclatureContentElement&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="180" x="30" y="160" as="geometry" />
         </mxCell>
         <mxCell id="fxR_Ewec4CdvPwis1Ule-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Типы обработок&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;жарка, очистка ...&lt;/span&gt;&lt;br&gt;&lt;div&gt;ProcessingType&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="170" x="600" y="40" as="geometry" />
+          <mxGeometry height="90" width="170" x="540" y="40" as="geometry" />
         </mxCell>
         <mxCell id="fxR_Ewec4CdvPwis1Ule-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Тип номенклатуры&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="130" x="500" y="520" as="geometry" />
+          <mxGeometry height="80" width="130" x="350" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="fxR_Ewec4CdvPwis1Ule-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;b&gt;Лицо&lt;/b&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="50" width="90" x="590" y="320" as="geometry" />
-        </mxCell>
-        <mxCell id="fxR_Ewec4CdvPwis1Ule-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;КодЛица&lt;/b&gt;" vertex="1">
-          <mxGeometry height="50" width="90" x="600" y="240" as="geometry" />
-        </mxCell>
-        <mxCell id="fxR_Ewec4CdvPwis1Ule-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Характеристики&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;калорийность&lt;/span&gt;&lt;br&gt;&lt;div&gt;NomenclatureExt&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="156" x="444" y="640" as="geometry" />
-        </mxCell>
-        <mxCell id="fxR_Ewec4CdvPwis1Ule-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;НоменклатураРасш&lt;/b&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="240" y="660" as="geometry" />
-        </mxCell>
-        <mxCell id="fxR_Ewec4CdvPwis1Ule-13" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-1">
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-23" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-6" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="fxR_Ewec4CdvPwis1Ule-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="390" y="450" as="sourcePoint" />
-            <mxPoint x="440" y="400" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;b&gt;Лицо&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="90" x="477" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;КодЛица&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="90" x="590" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Характеристики&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;калорийность&lt;/span&gt;&lt;br&gt;&lt;div&gt;NomenclatureExt&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="156" x="160" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;НоменклатураРасш&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="514" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-13" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curveGeometry=1;curved=1;" target="fxR_Ewec4CdvPwis1Ule-1">
+          <mxGeometry relative="1" x="0.0319" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-18" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-2" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.022;entryY=0.305;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fxR_Ewec4CdvPwis1Ule-21" edge="1" parent="1" source="fxR_Ewec4CdvPwis1Ule-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.427;entryY=-0.004;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="fxR_Ewec4CdvPwis1Ule-5">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
