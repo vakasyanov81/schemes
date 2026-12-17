@@ -1,0 +1,134 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="KekhBVFgt29kCQ-3lE3i">
+    <mxGraphModel dx="1414" dy="793" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IKr-byDzchF_k5gsKhd5-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;ФСНБ-22&lt;/b&gt;&lt;div&gt;корень базы&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="41" y="202" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ФСНБ - Федеральная сметно-нормативная база" vertex="1">
+          <mxGeometry height="30" width="280" x="50" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-4" edge="1" parent="1" source="IKr-byDzchF_k5gsKhd5-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-5" connectable="0" parent="IKr-byDzchF_k5gsKhd5-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Раздел" vertex="1">
+          <mxGeometry relative="1" x="0.08" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;ГЭСН&lt;/b&gt;&lt;div&gt;Справочник нормативных работ&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="31" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-2" edge="1" parent="1" source="IKr-byDzchF_k5gsKhd5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-3" connectable="0" parent="xi3756J7p9cdweiN-OE8-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Раздел" vertex="1">
+          <mxGeometry relative="1" x="-0.0364" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IKr-byDzchF_k5gsKhd5-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Работа&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Разработка грунта в отвал ...&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="281" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-5" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Код работы&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;01-01-001-01&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. NomenclatureCodes)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;ТипКода=ФгисЦС&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="140" x="281" y="202" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-7" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Состав работы&lt;/b&gt;&lt;div&gt;&lt;div&gt;(т. NomenclatureContent)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Type=ресурсный состав&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="175" x="263.5" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-12" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="xi3756J7p9cdweiN-OE8-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="441" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-18" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560.1953125" y="440.0546875" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Элемент состава&lt;/b&gt;&lt;div&gt;&lt;div&gt;(т. NomenclatureContentElement)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="197.5" x="485" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-2" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="-poE_Qf-C2oOTuKFrawf-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-5" connectable="0" parent="-poE_Qf-C2oOTuKFrawf-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="раздел" vertex="1">
+          <mxGeometry relative="1" x="-0.1232" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Ресурс&lt;/b&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Песок, вода, бульдозер...&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="485" y="329" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-3" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-15" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="xi3756J7p9cdweiN-OE8-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Код ресурса&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;91.01.01-035&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. NomenclatureCodes)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="171" x="438.5" y="209.5" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-20" edge="1" parent="1" source="xi3756J7p9cdweiN-OE8-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="-poE_Qf-C2oOTuKFrawf-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xi3756J7p9cdweiN-OE8-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Базовая расценка&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;цена в разрезе ценовой зоны, квартала и т.д.&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. Price)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="195" x="243.5" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="Rx_12phLBSvigVI0q93b-3" edge="1" parent="1" source="v3k-T_O0TxtfyWhalDNT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IKr-byDzchF_k5gsKhd5-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rx_12phLBSvigVI0q93b-4" connectable="0" parent="Rx_12phLBSvigVI0q93b-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="раздел" vertex="1">
+          <mxGeometry relative="1" x="-0.1626" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v3k-T_O0TxtfyWhalDNT-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Ресурсы&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;КСР - классификатор строительных ресурсов&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="163" x="161" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-4" edge="1" parent="1" source="-poE_Qf-C2oOTuKFrawf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v3k-T_O0TxtfyWhalDNT-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-6" connectable="0" parent="-poE_Qf-C2oOTuKFrawf-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="раздел" vertex="1">
+          <mxGeometry relative="1" x="-0.0541" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;Раздел ресурсов&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;&amp;nbsp;машина / материалы / люди&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;div&gt;(т. Номенклатура)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="163" x="411" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-22" edge="1" parent="1" source="-poE_Qf-C2oOTuKFrawf-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="xi3756J7p9cdweiN-OE8-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Наименование прайса&lt;/b&gt;&lt;br&gt;&lt;div&gt;&lt;div&gt;(т. PriceDocItem)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="148" x="649" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-27" edge="1" parent="1" source="-poE_Qf-C2oOTuKFrawf-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="-poE_Qf-C2oOTuKFrawf-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Прайс справочника минстроя&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;под конкретную ценовую зону&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;div&gt;(т. SupplierPriceDoc)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="103" width="182" x="660" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-23" edge="1" parent="1" source="-poE_Qf-C2oOTuKFrawf-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="-poE_Qf-C2oOTuKFrawf-19">
+          <mxGeometry relative="1" x="0.0811" as="geometry">
+            <Array as="points">
+              <mxPoint x="119.5" y="751.6" />
+              <mxPoint x="643.2" y="751.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Текущая расценка&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;цена в разрезе ценовой зоны, квартала и т.д.&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. Price)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="195" x="22" y="622" as="geometry" />
+        </mxCell>
+        <mxCell id="-poE_Qf-C2oOTuKFrawf-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;b&gt;Вид Цены&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(153, 153, 153);&quot;&gt;Тип цены (базовая или текущая)&lt;/span&gt;&lt;br&gt;&lt;div&gt;(т. PriceKind)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="209" x="465" y="625" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
